@@ -1,0 +1,9 @@
+{
+  "asset_name": "red_nether_brick",
+  "description": {
+    "color": "#440507",
+    "translate": "trim_material.neeblocks.red_nether_brick"
+  },
+  "ingredient": "neeblocks:red_nether_brick",
+  "item_model_index": 0.12
+}

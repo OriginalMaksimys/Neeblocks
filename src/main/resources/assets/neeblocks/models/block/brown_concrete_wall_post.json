@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_post",
+  "textures": {
+    "wall": "minecraft:block/brown_concrete",
+    "particle": "minecraft:block/brown_concrete"
+  },
+  "render_type": "solid"
+}

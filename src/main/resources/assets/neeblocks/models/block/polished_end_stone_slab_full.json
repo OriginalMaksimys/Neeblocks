@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "neeblocks:block/polished_end_stone",
+    "bottom": "neeblocks:block/polished_end_stone",
+    "top": "neeblocks:block/polished_end_stone",
+    "side": "neeblocks:block/polished_end_stone"
+  },
+  "render_type": "solid"
+}

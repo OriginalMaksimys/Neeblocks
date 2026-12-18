@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "minecraft:block/brain_coral_block",
+    "bottom": "minecraft:block/brain_coral_block",
+    "top": "minecraft:block/brain_coral_block",
+    "side": "minecraft:block/brain_coral_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:smooth_quartz"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_quartz_bricks",
+    "count": 1
+  }
+}

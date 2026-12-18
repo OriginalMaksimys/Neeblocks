@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:purpur_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_purpur_bricks",
+    "count": 1
+  }
+}

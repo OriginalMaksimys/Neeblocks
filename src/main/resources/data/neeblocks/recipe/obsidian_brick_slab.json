@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:obsidian_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:obsidian_brick_slab",
+    "count": 6
+  }
+}

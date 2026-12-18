@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:smooth_sandstone"
+    }
+  },
+  "result": {
+    "id": "neeblocks:smooth_sandstone_wall",
+    "count": 6
+  }
+}

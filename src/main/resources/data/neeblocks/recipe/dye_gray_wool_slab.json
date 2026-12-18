@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "wool_slabs",
+  "ingredients": [
+    {
+      "item": "minecraft:gray_dye"
+    },
+    [
+      {
+        "item": "neeblocks:white_wool_slab"
+      },
+      {
+        "item": "neeblocks:orange_wool_slab"
+      },
+      {
+        "item": "neeblocks:magenta_wool_slab"
+      },
+      {
+        "item": "neeblocks:light_blue_wool_slab"
+      },
+      {
+        "item": "neeblocks:yellow_wool_slab"
+      },
+      {
+        "item": "neeblocks:lime_wool_slab"
+      },
+      {
+        "item": "neeblocks:pink_wool_slab"
+      },
+      {
+        "item": "neeblocks:light_gray_wool_slab"
+      },
+      {
+        "item": "neeblocks:cyan_wool_slab"
+      },
+      {
+        "item": "neeblocks:purple_wool_slab"
+      },
+      {
+        "item": "neeblocks:blue_wool_slab"
+      },
+      {
+        "item": "neeblocks:brown_wool_slab"
+      },
+      {
+        "item": "neeblocks:green_wool_slab"
+      },
+      {
+        "item": "neeblocks:red_wool_slab"
+      },
+      {
+        "item": "neeblocks:black_wool_slab"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:gray_wool_slab"
+  }
+}

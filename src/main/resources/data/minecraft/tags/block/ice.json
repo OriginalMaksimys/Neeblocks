@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:blue_ice_bricks",
+    "neeblocks:blue_ice_brick_stairs",
+    "neeblocks:blue_ice_brick_slab",
+    "neeblocks:blue_ice_brick_wall"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "minecraft:block/dripstone_block",
+    "bottom": "minecraft:block/dripstone_block",
+    "top": "minecraft:block/dripstone_block",
+    "side": "minecraft:block/dripstone_block"
+  },
+  "render_type": "solid"
+}

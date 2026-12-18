@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "neeblocks:block/polished_purpur_block",
+    "particle": "neeblocks:block/polished_purpur_block"
+  },
+  "render_type": "solid"
+}

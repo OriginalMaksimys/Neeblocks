@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:polished_calcite"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_calcite_bricks",
+    "count": 1
+  }
+}

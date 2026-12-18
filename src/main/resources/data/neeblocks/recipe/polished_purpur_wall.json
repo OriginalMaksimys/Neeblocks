@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:polished_purpur"
+    }
+  },
+  "result": {
+    "id": "neeblocks:polished_purpur_wall",
+    "count": 6
+  }
+}

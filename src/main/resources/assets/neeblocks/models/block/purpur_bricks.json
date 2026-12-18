@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/purpur_bricks",
+    "up": "neeblocks:block/purpur_bricks",
+    "north": "neeblocks:block/purpur_bricks",
+    "east": "neeblocks:block/purpur_bricks",
+    "south": "neeblocks:block/purpur_bricks",
+    "west": "neeblocks:block/purpur_bricks",
+    "particle": "neeblocks:block/purpur_bricks"
+  },
+  "render_type": "solid"
+}

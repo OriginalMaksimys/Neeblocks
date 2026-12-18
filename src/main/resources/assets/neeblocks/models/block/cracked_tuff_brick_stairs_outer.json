@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "neeblocks:block/cracked_tuff_bricks",
+    "bottom": "neeblocks:block/cracked_tuff_bricks",
+    "top": "neeblocks:block/cracked_tuff_bricks",
+    "side": "neeblocks:block/cracked_tuff_bricks"
+  },
+  "render_type": "solid"
+}

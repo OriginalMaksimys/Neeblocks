@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "neeblocks:block/dripstone_bricks",
+    "bottom": "neeblocks:block/dripstone_bricks",
+    "top": "neeblocks:block/dripstone_bricks",
+    "side": "neeblocks:block/dripstone_bricks"
+  },
+  "render_type": "solid"
+}

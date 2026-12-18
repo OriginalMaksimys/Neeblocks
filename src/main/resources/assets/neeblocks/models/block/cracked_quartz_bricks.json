@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/cracked_quartz_bricks",
+    "up": "neeblocks:block/cracked_quartz_bricks",
+    "north": "neeblocks:block/cracked_quartz_bricks",
+    "east": "neeblocks:block/cracked_quartz_bricks",
+    "south": "neeblocks:block/cracked_quartz_bricks",
+    "west": "neeblocks:block/cracked_quartz_bricks",
+    "particle": "neeblocks:block/cracked_quartz_bricks"
+  },
+  "render_type": "solid"
+}

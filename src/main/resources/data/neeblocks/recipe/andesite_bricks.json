@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:polished_andesite"
+    }
+  },
+  "result": {
+    "id": "neeblocks:andesite_bricks",
+    "count": 4
+  }
+}

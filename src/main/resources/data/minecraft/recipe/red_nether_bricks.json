@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:red_nether_brick"
+    }
+  },
+  "result": {
+    "id": "minecraft:red_nether_bricks",
+    "count": 1
+  }
+}

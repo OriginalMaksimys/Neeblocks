@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:cracked_purpur_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:cracked_purpur_brick_wall",
+    "count": 6
+  }
+}

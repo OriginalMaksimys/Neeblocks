@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gray_wool"
+    }
+  },
+  "result": {
+    "id": "neeblocks:gray_wool_slab",
+    "count": 6
+  }
+}

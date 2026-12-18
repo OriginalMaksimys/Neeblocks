@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "minecraft:block/brown_wool",
+    "bottom": "minecraft:block/brown_wool",
+    "top": "minecraft:block/brown_wool",
+    "side": "minecraft:block/brown_wool"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/chiseled_diorite_bricks",
+    "up": "neeblocks:block/chiseled_diorite_bricks",
+    "north": "neeblocks:block/chiseled_diorite_bricks",
+    "east": "neeblocks:block/chiseled_diorite_bricks",
+    "south": "neeblocks:block/chiseled_diorite_bricks",
+    "west": "neeblocks:block/chiseled_diorite_bricks",
+    "particle": "neeblocks:block/chiseled_diorite_bricks"
+  },
+  "render_type": "solid"
+}

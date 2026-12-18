@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "id": "neeblocks:white_wool_slab",
+    "count": 6
+  }
+}

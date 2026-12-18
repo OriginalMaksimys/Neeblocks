@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:netherrack"
+    }
+  },
+  "result": {
+    "id": "neeblocks:polished_netherrack",
+    "count": 4
+  }
+}

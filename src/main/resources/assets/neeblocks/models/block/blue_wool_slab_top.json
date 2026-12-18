@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "minecraft:block/blue_wool",
+    "bottom": "minecraft:block/blue_wool",
+    "top": "minecraft:block/blue_wool",
+    "side": "minecraft:block/blue_wool"
+  },
+  "render_type": "solid"
+}

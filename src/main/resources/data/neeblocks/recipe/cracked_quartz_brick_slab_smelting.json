@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "experience": 0.1,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "neeblocks:quartz_brick_slab"
+  },
+  "result": {
+    "id": "neeblocks:cracked_quartz_brick_slab"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "priority": 2000,
+  "selector": "#neeblocks:sable_mass_wool_wall",
+  "properties": {
+    "sable:mass": 0.25
+  }
+}

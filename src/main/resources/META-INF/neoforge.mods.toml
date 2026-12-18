@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="GNU GPLv3"
+
+[[mods]]
+modId="neeblocks"
+version="1.2"
+displayName="Neeblocks"
+displayURL="https://www.curseforge.com/members/maksimys_/projects"
+logoFile="logo.png"
+credits="Made by Maksimys and Dino_0451"
+authors="Maksimys, Dino_0451"
+description="Have you ever dreamed of having more creative freedom, something Mojang has limited us so much in? Then this mod is for you! It adds tons of new variants of different blocks, even basalt bricks! All in all, have fun!"
+displayTest="IGNORE_SERVER_VERSION"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+[[mixins]]
+config="neeblocks.mixins.json"
+# End of user code block custom mixins
+
+[[dependencies.neeblocks]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.190,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.neeblocks]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

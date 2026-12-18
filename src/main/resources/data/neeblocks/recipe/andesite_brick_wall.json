@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:andesite_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:andesite_brick_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:calcite_slab",
+    "neeblocks:deepslate_slab",
+    "neeblocks:dripstone_slab",
+    "neeblocks:end_stone_slab",
+    "neeblocks:netherrack_slab",
+    "neeblocks:smooth_basalt_slab"
+  ]
+}

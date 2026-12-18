@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "neeblocks:block/cracked_dark_prismarine_bricks",
+    "bottom": "neeblocks:block/cracked_dark_prismarine_bricks",
+    "top": "neeblocks:block/cracked_dark_prismarine_bricks",
+    "side": "neeblocks:block/cracked_dark_prismarine_bricks"
+  },
+  "render_type": "solid"
+}

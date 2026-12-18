@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:blue_ice_bricks"
+  },
+  "result": {
+    "id": "neeblocks:blue_ice_brick_stairs",
+    "count": 1
+  }
+}

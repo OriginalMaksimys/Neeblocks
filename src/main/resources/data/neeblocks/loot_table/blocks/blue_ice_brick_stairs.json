@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "neeblocks:blocks/blue_ice_brick_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:match_tool",
+          "predicate": {
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "minecraft:silk_touch",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "neeblocks:blue_ice_brick_stairs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:diorite_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:diorite_brick_wall",
+    "count": 6
+  }
+}

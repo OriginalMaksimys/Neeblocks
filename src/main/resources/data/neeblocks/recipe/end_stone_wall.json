@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:end_stone"
+    }
+  },
+  "result": {
+    "id": "neeblocks:end_stone_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/chiseled_end_stone_bricks",
+    "up": "neeblocks:block/chiseled_end_stone_bricks",
+    "north": "neeblocks:block/chiseled_end_stone_bricks",
+    "east": "neeblocks:block/chiseled_end_stone_bricks",
+    "south": "neeblocks:block/chiseled_end_stone_bricks",
+    "west": "neeblocks:block/chiseled_end_stone_bricks",
+    "particle": "neeblocks:block/chiseled_end_stone_bricks"
+  },
+  "render_type": "solid"
+}

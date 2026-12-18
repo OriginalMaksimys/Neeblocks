@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:netherrack"
+    }
+  },
+  "result": {
+    "id": "neeblocks:netherrack_wall",
+    "count": 6
+  }
+}

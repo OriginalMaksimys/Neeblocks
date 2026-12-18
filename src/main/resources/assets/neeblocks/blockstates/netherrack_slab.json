@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/netherrack_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/netherrack_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/netherrack_slab_full"
+    }
+  }
+}

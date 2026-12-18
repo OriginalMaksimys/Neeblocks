@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:smooth_red_sandstone"
+  },
+  "result": {
+    "id": "neeblocks:smooth_red_sandstone_wall",
+    "count": 1
+  }
+}

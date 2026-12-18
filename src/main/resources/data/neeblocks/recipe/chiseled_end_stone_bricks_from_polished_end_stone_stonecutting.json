@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:polished_end_stone"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_end_stone_bricks",
+    "count": 1
+  }
+}

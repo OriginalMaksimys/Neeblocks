@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/cracked_basalt_bricks",
+    "up": "neeblocks:block/cracked_basalt_bricks",
+    "north": "neeblocks:block/cracked_basalt_bricks",
+    "east": "neeblocks:block/cracked_basalt_bricks",
+    "south": "neeblocks:block/cracked_basalt_bricks",
+    "west": "neeblocks:block/cracked_basalt_bricks",
+    "particle": "neeblocks:block/cracked_basalt_bricks"
+  },
+  "render_type": "solid"
+}

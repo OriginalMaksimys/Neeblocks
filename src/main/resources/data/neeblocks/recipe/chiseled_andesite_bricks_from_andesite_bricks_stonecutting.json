@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:andesite_bricks"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_andesite_bricks",
+    "count": 1
+  }
+}

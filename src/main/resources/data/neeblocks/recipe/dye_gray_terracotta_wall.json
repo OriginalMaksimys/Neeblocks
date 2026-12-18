@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "terracotta_walls",
+  "ingredients": [
+    {
+      "item": "minecraft:gray_dye"
+    },
+    [
+      {
+        "item": "neeblocks:white_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:orange_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:magenta_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:light_blue_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:yellow_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:lime_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:pink_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:light_gray_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:cyan_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:purple_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:blue_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:brown_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:green_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:red_terracotta_wall"
+      },
+      {
+        "item": "neeblocks:black_terracotta_wall"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:gray_terracotta_wall"
+  }
+}

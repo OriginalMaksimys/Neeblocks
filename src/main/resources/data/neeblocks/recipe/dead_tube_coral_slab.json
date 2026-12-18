@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:dead_tube_coral_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:dead_tube_coral_slab",
+    "count": 6
+  }
+}

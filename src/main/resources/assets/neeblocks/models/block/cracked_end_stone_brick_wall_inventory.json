@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "neeblocks:block/cracked_end_stone_bricks",
+    "particle": "neeblocks:block/cracked_end_stone_bricks"
+  },
+  "render_type": "solid"
+}

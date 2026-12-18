@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "concrete_stairs",
+  "ingredients": [
+    {
+      "item": "minecraft:light_gray_dye"
+    },
+    [
+      {
+        "item": "neeblocks:white_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:orange_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:magenta_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:light_blue_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:yellow_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:lime_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:pink_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:gray_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:cyan_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:purple_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:blue_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:brown_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:green_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:red_concrete_stairs"
+      },
+      {
+        "item": "neeblocks:black_concrete_stairs"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:light_gray_concrete_stairs"
+  }
+}

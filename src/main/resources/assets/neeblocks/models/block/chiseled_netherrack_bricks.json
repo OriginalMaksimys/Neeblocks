@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/chiseled_netherrack_bricks",
+    "up": "neeblocks:block/chiseled_netherrack_bricks",
+    "north": "neeblocks:block/chiseled_netherrack_bricks",
+    "east": "neeblocks:block/chiseled_netherrack_bricks",
+    "south": "neeblocks:block/chiseled_netherrack_bricks",
+    "west": "neeblocks:block/chiseled_netherrack_bricks",
+    "particle": "neeblocks:block/chiseled_netherrack_bricks"
+  },
+  "render_type": "solid"
+}

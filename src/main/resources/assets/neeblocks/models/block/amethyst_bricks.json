@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/amethyst_bricks",
+    "up": "neeblocks:block/amethyst_bricks",
+    "north": "neeblocks:block/amethyst_bricks",
+    "east": "neeblocks:block/amethyst_bricks",
+    "south": "neeblocks:block/amethyst_bricks",
+    "west": "neeblocks:block/amethyst_bricks",
+    "particle": "neeblocks:block/amethyst_bricks"
+  },
+  "render_type": "solid"
+}

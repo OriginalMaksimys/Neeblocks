@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/dripstone_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/dripstone_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/dripstone_slab_full"
+    }
+  }
+}

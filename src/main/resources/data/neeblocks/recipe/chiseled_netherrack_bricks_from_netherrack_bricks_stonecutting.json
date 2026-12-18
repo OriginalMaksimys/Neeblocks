@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:netherrack_bricks"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_netherrack_bricks",
+    "count": 1
+  }
+}

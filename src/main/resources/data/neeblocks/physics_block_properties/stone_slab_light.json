@@ -1,0 +1,14 @@
+{
+  "priority": 2000,
+  "selector": "#neeblocks:sable_mass_stone_slab_light",
+  "properties": {
+    "sable:mass": 0.5,
+    "sable:volume": 0.5
+  },
+  "overrides": {
+    "type=double": {
+      "sable:mass": 1.0,
+      "sable:volume": 1.0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:polished_diorite"
+    }
+  },
+  "result": {
+    "id": "neeblocks:polished_diorite_wall",
+    "count": 6
+  }
+}
