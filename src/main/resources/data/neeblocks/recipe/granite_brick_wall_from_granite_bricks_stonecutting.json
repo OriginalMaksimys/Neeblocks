@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:granite_bricks"
+  },
+  "result": {
+    "id": "neeblocks:granite_brick_wall",
+    "count": 1
+  }
+}

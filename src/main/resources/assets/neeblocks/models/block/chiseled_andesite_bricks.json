@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/chiseled_andesite_bricks",
+    "up": "neeblocks:block/chiseled_andesite_bricks",
+    "north": "neeblocks:block/chiseled_andesite_bricks",
+    "east": "neeblocks:block/chiseled_andesite_bricks",
+    "south": "neeblocks:block/chiseled_andesite_bricks",
+    "west": "neeblocks:block/chiseled_andesite_bricks",
+    "particle": "neeblocks:block/chiseled_andesite_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "terracotta_stairs",
+  "ingredients": [
+    {
+      "item": "minecraft:white_dye"
+    },
+    [
+      {
+        "item": "neeblocks:orange_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:magenta_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:light_blue_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:yellow_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:lime_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:pink_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:gray_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:light_gray_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:cyan_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:purple_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:blue_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:brown_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:green_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:red_terracotta_stairs"
+      },
+      {
+        "item": "neeblocks:black_terracotta_stairs"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:white_terracotta_stairs"
+  }
+}

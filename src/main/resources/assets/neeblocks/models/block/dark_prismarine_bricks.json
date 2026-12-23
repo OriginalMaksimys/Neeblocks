@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/dark_prismarine_bricks",
+    "up": "neeblocks:block/dark_prismarine_bricks",
+    "north": "neeblocks:block/dark_prismarine_bricks",
+    "east": "neeblocks:block/dark_prismarine_bricks",
+    "south": "neeblocks:block/dark_prismarine_bricks",
+    "west": "neeblocks:block/dark_prismarine_bricks",
+    "particle": "neeblocks:block/dark_prismarine_bricks"
+  },
+  "render_type": "solid"
+}

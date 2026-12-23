@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:amethyst_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:amethyst_brick_stairs",
+    "count": 4
+  }
+}

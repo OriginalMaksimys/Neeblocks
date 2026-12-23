@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ab"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:cracked_stone_brick_stairs"
+    },
+    "b": {
+      "item": "minecraft:vine"
+    }
+  },
+  "result": {
+    "id": "neeblocks:mossy_cracked_stone_brick_stairs",
+    "count": 1
+  }
+}

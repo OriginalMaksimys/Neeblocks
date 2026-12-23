@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "neeblocks:block/purpur_bricks",
+    "bottom": "neeblocks:block/purpur_bricks",
+    "top": "neeblocks:block/purpur_bricks",
+    "side": "neeblocks:block/purpur_bricks"
+  },
+  "render_type": "solid"
+}

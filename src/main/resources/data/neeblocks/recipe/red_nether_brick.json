@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:nether_brick"
+    },
+    "b": {
+      "item": "minecraft:nether_wart"
+    }
+  },
+  "result": {
+    "id": "neeblocks:red_nether_brick",
+    "count": 1
+  }
+}

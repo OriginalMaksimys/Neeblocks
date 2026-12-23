@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:calcite_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_calcite_bricks",
+    "count": 1
+  }
+}

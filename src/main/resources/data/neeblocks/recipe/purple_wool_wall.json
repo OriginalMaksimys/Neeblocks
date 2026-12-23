@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:purple_wool"
+    }
+  },
+  "result": {
+    "id": "neeblocks:purple_wool_wall",
+    "count": 6
+  }
+}

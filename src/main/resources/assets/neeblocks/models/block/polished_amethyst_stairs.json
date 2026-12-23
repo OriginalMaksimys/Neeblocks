@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "neeblocks:block/polished_amethyst",
+    "bottom": "neeblocks:block/polished_amethyst",
+    "top": "neeblocks:block/polished_amethyst",
+    "side": "neeblocks:block/polished_amethyst"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/brown_concrete_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/brown_concrete_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/brown_concrete_slab_full"
+    }
+  }
+}

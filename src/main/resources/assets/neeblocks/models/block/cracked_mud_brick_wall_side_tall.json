@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "neeblocks:block/cracked_mud_bricks_side",
+    "particle": "neeblocks:block/cracked_mud_bricks_side"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:cracked_tuff_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:cracked_tuff_brick_stairs",
+    "count": 4
+  }
+}

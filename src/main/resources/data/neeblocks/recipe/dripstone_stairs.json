@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:dripstone_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:dripstone_stairs",
+    "count": 4
+  }
+}

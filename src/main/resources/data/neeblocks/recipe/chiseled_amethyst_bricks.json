@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:amethyst_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_amethyst_bricks",
+    "count": 1
+  }
+}

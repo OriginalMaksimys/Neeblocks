@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/cracked_mud_bricks",
+    "up": "neeblocks:block/cracked_mud_bricks_side",
+    "north": "neeblocks:block/cracked_mud_bricks",
+    "east": "neeblocks:block/cracked_mud_bricks_side",
+    "south": "neeblocks:block/cracked_mud_bricks_side",
+    "west": "neeblocks:block/cracked_mud_bricks",
+    "particle": "neeblocks:block/cracked_mud_bricks"
+  },
+  "render_type": "solid"
+}

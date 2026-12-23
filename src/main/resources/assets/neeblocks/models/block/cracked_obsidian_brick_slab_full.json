@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "neeblocks:block/cracked_obsidian_bricks",
+    "bottom": "neeblocks:block/cracked_obsidian_bricks",
+    "top": "neeblocks:block/cracked_obsidian_bricks",
+    "side": "neeblocks:block/cracked_obsidian_bricks"
+  },
+  "render_type": "solid"
+}

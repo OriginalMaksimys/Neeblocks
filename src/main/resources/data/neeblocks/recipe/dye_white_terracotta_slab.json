@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "terracotta_slabs",
+  "ingredients": [
+    {
+      "item": "minecraft:white_dye"
+    },
+    [
+      {
+        "item": "neeblocks:orange_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:magenta_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:light_blue_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:yellow_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:lime_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:pink_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:gray_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:light_gray_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:cyan_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:purple_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:blue_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:brown_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:green_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:red_terracotta_slab"
+      },
+      {
+        "item": "neeblocks:black_terracotta_slab"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:white_terracotta_slab"
+  }
+}

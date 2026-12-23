@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=north,triggered=false": {
+      "model": "neeblocks:block/shiftcore"
+    },
+    "facing=north,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered"
+    },
+    "facing=east,triggered=false": {
+      "model": "neeblocks:block/shiftcore",
+      "y": 90
+    },
+    "facing=east,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered",
+      "y": 90
+    },
+    "facing=south,triggered=false": {
+      "model": "neeblocks:block/shiftcore",
+      "y": 180
+    },
+    "facing=south,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered",
+      "y": 180
+    },
+    "facing=west,triggered=false": {
+      "model": "neeblocks:block/shiftcore",
+      "y": 270
+    },
+    "facing=west,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered",
+      "y": 270
+    },
+    "facing=up,triggered=false": {
+      "model": "neeblocks:block/shiftcore",
+      "x": 270
+    },
+    "facing=up,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered",
+      "x": 270
+    },
+    "facing=down,triggered=false": {
+      "model": "neeblocks:block/shiftcore",
+      "x": 90
+    },
+    "facing=down,triggered=true": {
+      "model": "neeblocks:block/shiftcore_triggered",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "minecraft:block/black_wool",
+    "bottom": "minecraft:block/black_wool",
+    "top": "minecraft:block/black_wool",
+    "side": "minecraft:block/black_wool"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:red_nether_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_red_nether_bricks",
+    "count": 1
+  }
+}

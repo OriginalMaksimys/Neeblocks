@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/polished_end_stone",
+    "up": "neeblocks:block/polished_end_stone",
+    "north": "neeblocks:block/polished_end_stone",
+    "east": "neeblocks:block/polished_end_stone",
+    "south": "neeblocks:block/polished_end_stone",
+    "west": "neeblocks:block/polished_end_stone",
+    "particle": "neeblocks:block/polished_end_stone"
+  },
+  "render_type": "solid"
+}

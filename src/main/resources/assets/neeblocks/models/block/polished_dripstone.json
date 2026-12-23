@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/polished_dripstone",
+    "up": "neeblocks:block/polished_dripstone",
+    "north": "neeblocks:block/polished_dripstone",
+    "east": "neeblocks:block/polished_dripstone",
+    "south": "neeblocks:block/polished_dripstone",
+    "west": "neeblocks:block/polished_dripstone",
+    "particle": "neeblocks:block/polished_dripstone"
+  },
+  "render_type": "solid"
+}

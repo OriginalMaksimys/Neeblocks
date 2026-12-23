@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:polished_dripstone"
+    }
+  },
+  "result": {
+    "id": "neeblocks:dripstone_bricks",
+    "count": 4
+  }
+}

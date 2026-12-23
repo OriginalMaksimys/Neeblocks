@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/chiseled_red_nether_bricks",
+    "up": "neeblocks:block/chiseled_red_nether_bricks",
+    "north": "neeblocks:block/chiseled_red_nether_bricks",
+    "east": "neeblocks:block/chiseled_red_nether_bricks",
+    "south": "neeblocks:block/chiseled_red_nether_bricks",
+    "west": "neeblocks:block/chiseled_red_nether_bricks",
+    "particle": "neeblocks:block/chiseled_red_nether_bricks"
+  },
+  "render_type": "solid"
+}

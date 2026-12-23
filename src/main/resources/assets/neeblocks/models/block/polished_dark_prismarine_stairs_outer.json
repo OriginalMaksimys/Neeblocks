@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "neeblocks:block/polished_dark_prismarine",
+    "bottom": "neeblocks:block/polished_dark_prismarine",
+    "top": "neeblocks:block/polished_dark_prismarine",
+    "side": "neeblocks:block/polished_dark_prismarine"
+  },
+  "render_type": "solid"
+}

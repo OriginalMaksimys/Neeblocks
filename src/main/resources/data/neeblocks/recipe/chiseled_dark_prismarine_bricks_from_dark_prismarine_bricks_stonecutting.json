@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:dark_prismarine_bricks"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_dark_prismarine_bricks",
+    "count": 1
+  }
+}

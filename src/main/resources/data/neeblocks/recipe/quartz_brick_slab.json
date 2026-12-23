@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:quartz_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:quartz_brick_slab",
+    "count": 6
+  }
+}

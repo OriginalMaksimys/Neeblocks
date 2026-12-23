@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/light_blue_terracotta_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/light_blue_terracotta_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/light_blue_terracotta_slab_full"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "wool_walls",
+  "ingredients": [
+    {
+      "item": "minecraft:white_dye"
+    },
+    [
+      {
+        "item": "neeblocks:orange_wool_wall"
+      },
+      {
+        "item": "neeblocks:magenta_wool_wall"
+      },
+      {
+        "item": "neeblocks:light_blue_wool_wall"
+      },
+      {
+        "item": "neeblocks:yellow_wool_wall"
+      },
+      {
+        "item": "neeblocks:lime_wool_wall"
+      },
+      {
+        "item": "neeblocks:pink_wool_wall"
+      },
+      {
+        "item": "neeblocks:gray_wool_wall"
+      },
+      {
+        "item": "neeblocks:light_gray_wool_wall"
+      },
+      {
+        "item": "neeblocks:cyan_wool_wall"
+      },
+      {
+        "item": "neeblocks:purple_wool_wall"
+      },
+      {
+        "item": "neeblocks:blue_wool_wall"
+      },
+      {
+        "item": "neeblocks:brown_wool_wall"
+      },
+      {
+        "item": "neeblocks:green_wool_wall"
+      },
+      {
+        "item": "neeblocks:red_wool_wall"
+      },
+      {
+        "item": "neeblocks:black_wool_wall"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:white_wool_wall"
+  }
+}

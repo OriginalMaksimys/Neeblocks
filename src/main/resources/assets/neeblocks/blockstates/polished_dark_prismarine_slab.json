@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/polished_dark_prismarine_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/polished_dark_prismarine_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/polished_dark_prismarine_slab_full"
+    }
+  }
+}

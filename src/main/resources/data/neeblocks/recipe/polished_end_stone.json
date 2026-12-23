@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:end_stone"
+    }
+  },
+  "result": {
+    "id": "neeblocks:polished_end_stone",
+    "count": 4
+  }
+}

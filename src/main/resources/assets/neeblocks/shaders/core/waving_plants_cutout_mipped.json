@@ -1,0 +1,1821 @@
+{
+  "vertex": "neeblocks:waving_plants",
+  "fragment": "neeblocks:waving_plants_cutout_mipped",
+  "samplers": [
+    {
+      "name": "Sampler0"
+    },
+    {
+      "name": "Sampler2"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "ModelViewMat",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "ProjMat",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "ChunkOffset",
+      "type": "float",
+      "count": 3,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ColorModulator",
+      "type": "float",
+      "count": 4,
+      "values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "FogStart",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    },
+    {
+      "name": "FogEnd",
+      "type": "float",
+      "count": 1,
+      "values": [
+        1.0
+      ]
+    },
+    {
+      "name": "FogColor",
+      "type": "float",
+      "count": 4,
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "FogShape",
+      "type": "int",
+      "count": 1,
+      "values": [
+        0
+      ]
+    },
+    {
+      "name": "GameTime",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    },
+    {
+      "name": "CameraPhase",
+      "type": "float",
+      "count": 2,
+      "values": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CameraPhaseY",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    },
+    {
+      "name": "PlantGroup0",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup1",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup2",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup3",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup4",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup5",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup6",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantGroup7",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect0",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect1",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect2",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect3",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect4",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect5",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect6",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect7",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect8",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect9",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect10",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect11",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect12",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect13",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect14",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect15",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect16",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect17",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect18",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect19",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect20",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect21",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect22",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect23",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect24",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect25",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect26",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect27",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect28",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect29",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect30",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect31",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect32",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect33",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect34",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect35",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect36",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect37",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect38",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect39",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect40",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect41",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect42",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect43",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect44",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect45",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect46",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect47",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect48",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect49",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect50",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect51",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect52",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect53",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect54",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect55",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect56",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect57",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect58",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect59",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect60",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect61",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect62",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect63",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect64",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect65",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect66",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect67",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect68",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect69",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect70",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect71",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect72",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect73",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect74",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect75",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect76",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect77",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect78",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect79",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect80",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect81",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect82",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect83",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect84",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect85",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect86",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect87",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect88",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect89",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect90",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect91",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect92",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect93",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect94",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect95",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect96",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect97",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect98",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect99",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect100",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect101",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect102",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect103",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect104",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect105",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect106",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect107",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect108",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect109",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect110",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect111",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect112",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect113",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect114",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect115",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect116",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect117",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect118",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect119",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect120",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect121",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect122",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect123",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect124",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect125",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect126",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect127",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect128",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect129",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect130",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect131",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect132",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect133",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect134",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect135",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect136",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect137",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect138",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect139",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect140",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect141",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect142",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "PlantRect143",
+      "type": "float",
+      "count": 4,
+      "values": [
+        2.0,
+        2.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "name": "SnowFrost",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    }
+  ]
+}

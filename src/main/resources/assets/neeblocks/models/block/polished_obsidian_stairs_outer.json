@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "neeblocks:block/polished_obsidian",
+    "bottom": "neeblocks:block/polished_obsidian",
+    "top": "neeblocks:block/polished_obsidian",
+    "side": "neeblocks:block/polished_obsidian"
+  },
+  "render_type": "solid"
+}

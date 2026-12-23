@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/cracked_tuff_brick_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/cracked_tuff_brick_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/cracked_tuff_brick_slab_full"
+    }
+  }
+}

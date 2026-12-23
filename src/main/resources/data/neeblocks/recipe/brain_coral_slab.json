@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:brain_coral_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:brain_coral_slab",
+    "count": 6
+  }
+}

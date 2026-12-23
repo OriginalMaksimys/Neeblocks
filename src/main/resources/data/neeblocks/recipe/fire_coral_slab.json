@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:fire_coral_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:fire_coral_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:quartz_bricks"
+  },
+  "result": {
+    "id": "neeblocks:quartz_brick_slab",
+    "count": 2
+  }
+}

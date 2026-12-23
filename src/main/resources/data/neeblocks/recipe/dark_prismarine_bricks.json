@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:polished_dark_prismarine"
+    }
+  },
+  "result": {
+    "id": "neeblocks:dark_prismarine_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:black_wool_stairs",
+    "neeblocks:blue_wool_stairs",
+    "neeblocks:brown_wool_stairs",
+    "neeblocks:cyan_wool_stairs",
+    "neeblocks:gray_wool_stairs",
+    "neeblocks:green_wool_stairs",
+    "neeblocks:light_blue_wool_stairs",
+    "neeblocks:light_gray_wool_stairs",
+    "neeblocks:lime_wool_stairs",
+    "neeblocks:magenta_wool_stairs",
+    "neeblocks:orange_wool_stairs",
+    "neeblocks:pink_wool_stairs",
+    "neeblocks:purple_wool_stairs",
+    "neeblocks:red_wool_stairs",
+    "neeblocks:white_wool_stairs",
+    "neeblocks:yellow_wool_stairs"
+  ]
+}

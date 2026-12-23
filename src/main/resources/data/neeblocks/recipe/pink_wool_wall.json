@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:pink_wool"
+    }
+  },
+  "result": {
+    "id": "neeblocks:pink_wool_wall",
+    "count": 6
+  }
+}

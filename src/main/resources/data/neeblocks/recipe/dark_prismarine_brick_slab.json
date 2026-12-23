@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:dark_prismarine_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:dark_prismarine_brick_slab",
+    "count": 6
+  }
+}

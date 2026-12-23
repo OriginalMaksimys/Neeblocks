@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "neeblocks:block/polished_netherrack",
+    "bottom": "neeblocks:block/polished_netherrack",
+    "top": "neeblocks:block/polished_netherrack",
+    "side": "neeblocks:block/polished_netherrack"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "neeblocks:block/mossy_cracked_stone_bricks",
+    "bottom": "neeblocks:block/mossy_cracked_stone_bricks",
+    "top": "neeblocks:block/mossy_cracked_stone_bricks",
+    "side": "neeblocks:block/mossy_cracked_stone_bricks"
+  },
+  "render_type": "solid"
+}

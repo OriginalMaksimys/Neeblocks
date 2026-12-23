@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:polished_dripstone"
+  },
+  "result": {
+    "id": "neeblocks:dripstone_brick_wall",
+    "count": 1
+  }
+}

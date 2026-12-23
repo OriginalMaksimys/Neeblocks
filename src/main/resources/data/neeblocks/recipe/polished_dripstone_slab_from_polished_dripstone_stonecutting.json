@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:polished_dripstone"
+  },
+  "result": {
+    "id": "neeblocks:polished_dripstone_slab",
+    "count": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/polished_obsidian",
+    "up": "neeblocks:block/polished_obsidian",
+    "north": "neeblocks:block/polished_obsidian",
+    "east": "neeblocks:block/polished_obsidian",
+    "south": "neeblocks:block/polished_obsidian",
+    "west": "neeblocks:block/polished_obsidian",
+    "particle": "neeblocks:block/polished_obsidian"
+  },
+  "render_type": "solid"
+}

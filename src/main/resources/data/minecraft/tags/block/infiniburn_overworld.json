@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:netherrack_stairs",
+    "neeblocks:netherrack_slab",
+    "neeblocks:netherrack_wall",
+    "neeblocks:polished_netherrack",
+    "neeblocks:polished_netherrack_stairs",
+    "neeblocks:polished_netherrack_slab",
+    "neeblocks:polished_netherrack_wall",
+    "neeblocks:netherrack_bricks",
+    "neeblocks:netherrack_brick_stairs",
+    "neeblocks:netherrack_brick_slab",
+    "neeblocks:netherrack_brick_wall",
+    "neeblocks:chiseled_netherrack_bricks",
+    "neeblocks:cracked_netherrack_bricks",
+    "neeblocks:cracked_netherrack_brick_stairs",
+    "neeblocks:cracked_netherrack_brick_slab",
+    "neeblocks:cracked_netherrack_brick_wall"
+  ]
+}

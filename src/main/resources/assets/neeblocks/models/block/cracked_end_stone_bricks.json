@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/cracked_end_stone_bricks",
+    "up": "neeblocks:block/cracked_end_stone_bricks",
+    "north": "neeblocks:block/cracked_end_stone_bricks",
+    "east": "neeblocks:block/cracked_end_stone_bricks",
+    "south": "neeblocks:block/cracked_end_stone_bricks",
+    "west": "neeblocks:block/cracked_end_stone_bricks",
+    "particle": "neeblocks:block/cracked_end_stone_bricks"
+  },
+  "render_type": "solid"
+}

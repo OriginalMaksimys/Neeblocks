@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:netherrack_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_netherrack_bricks",
+    "count": 1
+  }
+}

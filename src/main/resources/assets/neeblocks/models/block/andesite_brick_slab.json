@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "neeblocks:block/andesite_bricks",
+    "bottom": "neeblocks:block/andesite_bricks",
+    "top": "neeblocks:block/andesite_bricks",
+    "side": "neeblocks:block/andesite_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_post",
+  "textures": {
+    "wall": "neeblocks:block/diorite_bricks",
+    "particle": "neeblocks:block/diorite_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/polished_calcite_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/polished_calcite_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/polished_calcite_slab_full"
+    }
+  }
+}

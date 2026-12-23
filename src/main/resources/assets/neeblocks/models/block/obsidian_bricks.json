@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/obsidian_bricks",
+    "up": "neeblocks:block/obsidian_bricks",
+    "north": "neeblocks:block/obsidian_bricks",
+    "east": "neeblocks:block/obsidian_bricks",
+    "south": "neeblocks:block/obsidian_bricks",
+    "west": "neeblocks:block/obsidian_bricks",
+    "particle": "neeblocks:block/obsidian_bricks"
+  },
+  "render_type": "solid"
+}

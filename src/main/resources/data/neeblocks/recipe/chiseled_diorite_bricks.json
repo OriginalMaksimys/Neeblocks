@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:diorite_brick_slab"
+    }
+  },
+  "result": {
+    "id": "neeblocks:chiseled_diorite_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:polished_obsidian",
+    "neeblocks:chiseled_obsidian_bricks",
+    "neeblocks:cracked_obsidian_bricks",
+    "neeblocks:obsidian_bricks"
+  ]
+}

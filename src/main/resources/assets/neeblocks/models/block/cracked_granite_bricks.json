@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/cracked_granite_bricks",
+    "up": "neeblocks:block/cracked_granite_bricks",
+    "north": "neeblocks:block/cracked_granite_bricks",
+    "east": "neeblocks:block/cracked_granite_bricks",
+    "south": "neeblocks:block/cracked_granite_bricks",
+    "west": "neeblocks:block/cracked_granite_bricks",
+    "particle": "neeblocks:block/cracked_granite_bricks"
+  },
+  "render_type": "solid"
+}

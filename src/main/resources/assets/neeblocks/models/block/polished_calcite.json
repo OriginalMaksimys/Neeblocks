@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/polished_calcite",
+    "up": "neeblocks:block/polished_calcite",
+    "north": "neeblocks:block/polished_calcite",
+    "east": "neeblocks:block/polished_calcite",
+    "south": "neeblocks:block/polished_calcite",
+    "west": "neeblocks:block/polished_calcite",
+    "particle": "neeblocks:block/polished_calcite"
+  },
+  "render_type": "solid"
+}

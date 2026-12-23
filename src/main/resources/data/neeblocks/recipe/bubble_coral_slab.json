@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:bubble_coral_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:bubble_coral_slab",
+    "count": 6
+  }
+}

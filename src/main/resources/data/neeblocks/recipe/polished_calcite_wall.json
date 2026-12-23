@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:polished_calcite"
+    }
+  },
+  "result": {
+    "id": "neeblocks:polished_calcite_wall",
+    "count": 6
+  }
+}

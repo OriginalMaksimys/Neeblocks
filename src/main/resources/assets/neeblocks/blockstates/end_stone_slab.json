@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/end_stone_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/end_stone_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/end_stone_slab_full"
+    }
+  }
+}

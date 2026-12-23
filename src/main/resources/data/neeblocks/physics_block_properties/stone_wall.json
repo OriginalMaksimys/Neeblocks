@@ -1,0 +1,7 @@
+{
+  "priority": 2000,
+  "selector": "#neeblocks:sable_mass_stone_wall",
+  "properties": {
+    "sable:mass": 1
+  }
+}

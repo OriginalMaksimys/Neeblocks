@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/polished_netherrack",
+    "up": "neeblocks:block/polished_netherrack",
+    "north": "neeblocks:block/polished_netherrack",
+    "east": "neeblocks:block/polished_netherrack",
+    "south": "neeblocks:block/polished_netherrack",
+    "west": "neeblocks:block/polished_netherrack",
+    "particle": "neeblocks:block/polished_netherrack"
+  },
+  "render_type": "solid"
+}

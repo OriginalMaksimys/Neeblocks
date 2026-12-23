@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/polished_diorite",
+    "up": "neeblocks:block/diorite_bricks",
+    "north": "neeblocks:block/diorite_bricks",
+    "east": "neeblocks:block/diorite_bricks",
+    "south": "neeblocks:block/diorite_bricks",
+    "west": "neeblocks:block/diorite_bricks",
+    "particle": "minecraft:block/polished_diorite"
+  },
+  "render_type": "solid"
+}

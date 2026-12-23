@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:nether_brick",
+    "neeblocks:red_nether_brick"
+  ]
+}

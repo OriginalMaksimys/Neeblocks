@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:horn_coral_block"
+    }
+  },
+  "result": {
+    "id": "neeblocks:horn_coral_slab",
+    "count": 6
+  }
+}

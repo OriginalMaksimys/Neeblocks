@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "neeblocks:purpur_bricks"
+  },
+  "result": {
+    "id": "neeblocks:chiseled_purpur_bricks",
+    "count": 1
+  }
+}

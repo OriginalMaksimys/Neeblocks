@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "id": "neeblocks:blue_wool_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:cracked_obsidian_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:cracked_obsidian_brick_wall",
+    "count": 6
+  }
+}

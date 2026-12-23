@@ -1,0 +1,8 @@
+{
+  "priority": 2000,
+  "selector": "#neeblocks:sable_mass_obsidian_stairs",
+  "properties": {
+    "sable:mass": 1.5,
+    "sable:volume": 0.75
+  }
+}

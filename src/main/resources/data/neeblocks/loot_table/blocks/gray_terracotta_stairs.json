@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "neeblocks:blocks/gray_terracotta_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "neeblocks:gray_terracotta_stairs"
+        }
+      ]
+    }
+  ]
+}

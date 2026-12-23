@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:polished_calcite"
+    }
+  },
+  "result": {
+    "id": "neeblocks:calcite_bricks",
+    "count": 4
+  }
+}

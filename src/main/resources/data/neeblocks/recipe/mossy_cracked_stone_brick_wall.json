@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "neeblocks:mossy_cracked_stone_bricks"
+    }
+  },
+  "result": {
+    "id": "neeblocks:mossy_cracked_stone_brick_wall",
+    "count": 6
+  }
+}

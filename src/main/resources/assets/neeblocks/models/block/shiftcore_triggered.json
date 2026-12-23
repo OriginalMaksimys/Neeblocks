@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_directional",
+  "textures": {
+    "down": "neeblocks:block/shiftcore_side",
+    "east": "neeblocks:block/shiftcore_side",
+    "north": "neeblocks:block/shiftcore_front",
+    "particle": "neeblocks:block/shiftcore_front",
+    "south": "neeblocks:block/shiftcore_back_triggered",
+    "up": "neeblocks:block/shiftcore_side",
+    "west": "neeblocks:block/shiftcore_side"
+  }
+}

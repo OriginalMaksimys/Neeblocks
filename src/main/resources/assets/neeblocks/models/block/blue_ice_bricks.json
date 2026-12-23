@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neeblocks:block/blue_ice_bricks",
+    "up": "neeblocks:block/blue_ice_bricks",
+    "north": "neeblocks:block/blue_ice_bricks",
+    "east": "neeblocks:block/blue_ice_bricks",
+    "south": "neeblocks:block/blue_ice_bricks",
+    "west": "neeblocks:block/blue_ice_bricks",
+    "particle": "neeblocks:block/blue_ice_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "neeblocks:black_wool_wall",
+    "neeblocks:blue_wool_wall",
+    "neeblocks:brown_wool_wall",
+    "neeblocks:cyan_wool_wall",
+    "neeblocks:gray_wool_wall",
+    "neeblocks:green_wool_wall",
+    "neeblocks:light_blue_wool_wall",
+    "neeblocks:light_gray_wool_wall",
+    "neeblocks:lime_wool_wall",
+    "neeblocks:magenta_wool_wall",
+    "neeblocks:orange_wool_wall",
+    "neeblocks:pink_wool_wall",
+    "neeblocks:purple_wool_wall",
+    "neeblocks:red_wool_wall",
+    "neeblocks:white_wool_wall",
+    "neeblocks:yellow_wool_wall"
+  ]
+}

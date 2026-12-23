@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:calcite"
+    }
+  },
+  "result": {
+    "id": "neeblocks:calcite_stairs",
+    "count": 4
+  }
+}

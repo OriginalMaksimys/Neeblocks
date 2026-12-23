@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:blue_ice"
+    }
+  },
+  "result": {
+    "id": "neeblocks:blue_ice_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "neeblocks:block/polished_obsidian_slab"
+    },
+    "type=top": {
+      "model": "neeblocks:block/polished_obsidian_slab_top"
+    },
+    "type=double": {
+      "model": "neeblocks:block/polished_obsidian_slab_full"
+    }
+  }
+}

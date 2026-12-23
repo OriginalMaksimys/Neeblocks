@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "concrete_walls",
+  "ingredients": [
+    {
+      "item": "minecraft:red_dye"
+    },
+    [
+      {
+        "item": "neeblocks:white_concrete_wall"
+      },
+      {
+        "item": "neeblocks:orange_concrete_wall"
+      },
+      {
+        "item": "neeblocks:magenta_concrete_wall"
+      },
+      {
+        "item": "neeblocks:light_blue_concrete_wall"
+      },
+      {
+        "item": "neeblocks:yellow_concrete_wall"
+      },
+      {
+        "item": "neeblocks:lime_concrete_wall"
+      },
+      {
+        "item": "neeblocks:pink_concrete_wall"
+      },
+      {
+        "item": "neeblocks:gray_concrete_wall"
+      },
+      {
+        "item": "neeblocks:light_gray_concrete_wall"
+      },
+      {
+        "item": "neeblocks:cyan_concrete_wall"
+      },
+      {
+        "item": "neeblocks:purple_concrete_wall"
+      },
+      {
+        "item": "neeblocks:blue_concrete_wall"
+      },
+      {
+        "item": "neeblocks:brown_concrete_wall"
+      },
+      {
+        "item": "neeblocks:green_concrete_wall"
+      },
+      {
+        "item": "neeblocks:black_concrete_wall"
+      }
+    ]
+  ],
+  "result": {
+    "id": "neeblocks:red_concrete_wall"
+  }
+}
